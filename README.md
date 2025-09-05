@@ -1,10 +1,24 @@
 # triangler
-Makes triangle based illustration out of an image.
 
-- Put the image on a `canvas`
-- Draw 8 initial triangles and give them the average color of the area they cover
-- Check which triangle has the highest deviation in color
-- Split this triangle, reset the colors of 2 newly created triangles
-- Measure deviation again, split, color, etc, etc
+## Project setup
+```
+npm install
+```
 
-http://innouveau.nl/triangler/
+### Compiles and hot-reloads for development
+```
+npm run serve
+```
+
+### Compiles and minifies for production
+```
+npm run build
+```
+
+### Lints and fixes files
+```
+npm run lint
+```
+
+### Customize configuration
+See [Configuration Reference](https://cli.vuejs.org/config/).
